@@ -1,0 +1,100 @@
+<html long="en">
+    <head>
+        <meta charset="UTF-8">
+        <title> My Modern Website</title>
+        <style>
+            body{
+                margin:0;
+                font-family: Arial, sans-serif;
+            }
+            header{
+                background: #222;
+                color: white;
+                padding: 15px ;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            nav a{
+                color: white;
+                margin: 0 10px;
+                text-decoration: none;
+                cursor: pointer;
+            }
+            nav a:hover{
+                text-decoration: underline;
+            }
+            .hero{
+                text-align: center;
+                padding: 80px 20px;
+                background: linear-gradient(to right, #667eea, #764ba2);
+                color: white;
+            }
+            button{
+                padding: 10px 20px;
+                border: none;
+                background: #fff;
+                color: #764ba2;
+                cursor: pointer;
+                border-radius: 5px;
+                margin-top:15px ;
+            }
+            button:hover{
+                background: #ddd;
+            }
+            footer{
+                text-align: center;
+                padding: 10px;
+                background: #222;
+                color: white;
+                position: fixed;
+                width: 100%;
+                bottom: 0;
+            }
+            .active{
+                display: block;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1> My Modern Website</h1>
+            <nav>
+                    <a onclick="showpage('home')">Home</a>
+                    <a onclick="showpage('about')">About</a>
+                    <a onclick="showpage('contact')">Contact</a>
+            </nav>    
+        </header>
+        <section id="home" class="hero active">
+            <h2>Welcome to My Modern Website</h2>
+            <p>This website is built with HTML, CSS & JavaScript in ONE file.</p>
+            <button onclick="showMessage()"> Click Me</button>
+        </section>
+        <section id="anout" class="content">
+            <h2>About Us</h2>
+            <p>This is a simple modern website design. All code is written in a single HTML file for easy deployment and management.<br>
+                Perfect for beginners and assignments. It is a great way to learn web development basics!
+            </p>
+        </section>
+        <section id="contact" class="content">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, feel free to reach out!</p>
+            <p>Email: maknunajannat@gmail.com</p>
+            <p>Phone: +880 1753-986703</p>
+        </section>
+        <footer>
+            <p>&copy; 2025 My Modern Website</p>
+        </footer>
+        <script>
+            function showMessage(){
+                alert("Welcome! You clicked the button.");
+            }
+            function showPage(pageID){
+                document.getElementById('home').classList.remove('active');
+                document.getElementById('about').classList.remove('active');
+                document.getElementById('contact').classList.remove('active');
+                document.getElementById(pageID).classList.add('active');
+            }
+        </script>
+    </body>
+</html>
